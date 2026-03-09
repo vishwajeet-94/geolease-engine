@@ -1,0 +1,5 @@
+{
+  "name": "GeoLease",
+  "description": "Hyper-local real estate MVP for Naraingarh, Haryana with AI-powered property search.",
+  "requestFramePermissions": ["geolocation"]
+}
